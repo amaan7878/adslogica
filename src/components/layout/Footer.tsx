@@ -5,8 +5,10 @@ interface FooterProps {
   onOpenCookieSettings: () => void;
 }
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 export function Footer({ onOpenCookieSettings }: FooterProps) {
-  const year = new Date().getFullYear();
+  const year = CURRENT_YEAR;
 
   return (
     <footer className="mt-20 border-t border-purple-500/20 bg-[#06040d]">

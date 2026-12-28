@@ -11,7 +11,7 @@ export interface CookiePreferences {
 
 const STORAGE_KEY = 'adslogica_cookie_prefs';
 
-export function getStoredCookiePrefs(): CookiePreferences | null {
+function getStoredCookiePrefs(): CookiePreferences | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     return raw ? (JSON.parse(raw) as CookiePreferences) : null;

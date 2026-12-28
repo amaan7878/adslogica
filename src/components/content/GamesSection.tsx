@@ -19,7 +19,9 @@ function NeonSnakeGame() {
   const [best, setBest] = useState(() => Number(localStorage.getItem('adslogica_snake_best') || 0));
 
   const dirRef = useRef(dir);
-  dirRef.current = dir;
+  useEffect(() => {
+    dirRef.current = dir;
+  }, [dir]);
 
   const spawnFood = (occupied: { x: number; y: number }[]) => {
     let next = { x: Math.floor(Math.random() * GRID), y: Math.floor(Math.random() * GRID) };
