@@ -1,4 +1,4 @@
-export type AdNetworkId = 'adsterra' | 'aads' | 'monetag';
+export type AdNetworkId = 'adsterra' | 'aads' | 'monetag' | 'mindiad';
 
 export type AdPlacementKind =
   | 'horizontal-banner'
@@ -50,5 +50,5 @@ export interface AdNetworkMeta {
   title: string;
   badge: string;
   subtitle: string;
-  accentColor: 'purple' | 'cyan' | 'fuchsia';
+  accentColor: 'purple' | 'cyan' | 'fuchsia' | 'emerald';
 }

@@ -30,7 +30,7 @@ export function PrivacyPolicyPage() {
           <section>
             <h2 className="font-display text-lg font-semibold text-white">3. Third-Party Advertising Partners</h2>
             <p className="mt-2">
-              AdsLogica is structured to integrate independent advertising networks, including <strong>Adsterra</strong>, <strong>AADS</strong>, and <strong>Monetag</strong>. Once activated, these third-party vendors may use cookies, web beacons, or similar technologies to serve relevant advertisements and measure campaign performance in accordance with their respective privacy policies.
+              AdsLogica is structured to integrate independent advertising networks, including <strong>Adsterra</strong>, <strong>AADS</strong>, <strong>Monetag</strong>, and <strong>Mindiad</strong>. Once activated, these third-party vendors may use cookies, web beacons, or similar technologies to serve relevant advertisements and measure campaign performance in accordance with their respective privacy policies.
             </p>
           </section>
 

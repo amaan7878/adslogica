@@ -61,7 +61,7 @@ export function CookieConsent({ forceOpenModal, onCloseModal }: CookieConsentPro
             <div className="flex items-start gap-3">
               <Cookie className="mt-0.5 h-5 w-5 shrink-0 text-purple-400" />
               <p className="text-xs leading-relaxed text-slate-300 sm:text-sm">
-                AdsLogica uses essential cookies for site functionality and configurable preferences for analytics and future advertising partners (Adsterra, AADS, Monetag). Read our{' '}
+                AdsLogica uses essential cookies for site functionality and configurable preferences for analytics and future advertising partners (Adsterra, AADS, Monetag, Mindiad). Read our{' '}
                 <Link to="/privacy-policy" className="text-purple-300 underline hover:text-purple-200">
                   Privacy Policy
                 </Link>
@@ -154,7 +154,7 @@ export function CookieConsent({ forceOpenModal, onCloseModal }: CookieConsentPro
                 <div className="pr-3">
                   <p className="text-sm font-semibold text-white">Advertising Partners</p>
                   <p className="text-xs text-slate-400">
-                    Controls consent for third-party networks (Adsterra, AADS, Monetag) when enabled.
+                    Controls consent for third-party networks (Adsterra, AADS, Monetag, Mindiad) when enabled.
                   </p>
                 </div>
                 <input

@@ -1,6 +1,7 @@
 import { AdsterraSection } from '../ads/adsterra/AdsterraSection';
 import { AadsSection } from '../ads/aads/AadsSection';
 import { MonetagSection } from '../ads/monetag/MonetagSection';
+import { MindiadSection } from '../ads/mindiad/MindiadSection';
 import { WelcomeSection } from '../components/content/WelcomeSection';
 import { GamesSection } from '../components/content/GamesSection';
 import { ToolsSection } from '../components/content/ToolsSection';
@@ -14,6 +15,7 @@ export function HomePage() {
         <AdsterraSection />
         <AadsSection />
         <MonetagSection />
+        <MindiadSection />
       </div>
 
       {/* Actual Website Content Below All Three Advertising Sections */}
